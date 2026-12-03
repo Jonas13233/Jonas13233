@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Jonas 👋
 
-<!--
-**Jonas13233/Jonas13233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+   I like figuring out how hardware works and writing small tools that save me time. My projects range from exploring
+ router firmware to getting measurement data into CAD.
 
-Here are some ideas to get you started:
+   ## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+   - **Routers & embedded Linux:** I explore OpenWrt and vendor firmware to understand how routers boot, how their
+ software fits together, and what the hardware can support.
+   - **Python & CAD:** I write scripts for the repetitive steps between taking a measurement and using it in a drawing.
+
+   ## Featured project
+
+   [**x3p-profile-to-dxf**](https://github.com/Jonas13233/x3p-profile-to-dxf) turns X3P measurement profiles into DXF
+ files for CAD. Give it one profile or a whole batch: it keeps the original filenames, changes the extension, and
+ carries on if one file fails.
